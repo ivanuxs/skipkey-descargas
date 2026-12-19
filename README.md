@@ -14,9 +14,9 @@ Cada versión publicada incluye los archivos `.deb`, `.AppImage` y `.exe` corres
 
 | Archivo | Sistema | Qué es |
 |---|---|---|
-| `skipkey_1.5.6_amd64.deb` | Linux (Ubuntu, Debian y derivadas) | Instalador recomendado para Linux; instala SkipKey y crea los accesos directos. |
-| `skipkey-1.5.6-x86_64.AppImage` | Linux genérico (x86_64) | Versión portátil: dale permiso de ejecución (`chmod +x`) y ábrela directamente, sin instalar. |
-| `SkipKey_Instalador_1.5.6.exe` | Windows 10 y 11 | Instalador para Windows; no requiere permisos de administrador. |
+| `skipkey_1.5.8_amd64.deb` | Linux (Ubuntu, Debian y derivadas) | Instalador recomendado para Linux; instala SkipKey y crea los accesos directos. |
+| `skipkey-1.5.8-x86_64.AppImage` | Linux genérico (x86_64) | Versión portátil: dale permiso de ejecución (`chmod +x`) y ábrela directamente, sin instalar. |
+| `SkipKey_Instalador_1.5.8.exe` | Windows 10 y 11 | Instalador para Windows; no requiere permisos de administrador. |
 | `SHA256SUMS` | — | Sumas de comprobación para verificar los archivos descargados. |
 
 En resumen: **Ubuntu/Debian → `.deb`**, **otra distro Linux → `.AppImage`**, **Windows → `.exe`**.
@@ -28,7 +28,7 @@ En resumen: **Ubuntu/Debian → `.deb`**, **otra distro Linux → `.AppImage`**,
 Compara el `sha256` del archivo con el que aparece en las notas de la versión:
 
 ```bash
-sha256sum skipkey_1.5.6_amd64.deb
+sha256sum skipkey_1.5.8_amd64.deb
 ```
 
 Los archivos se publican sin firmar; Windows puede mostrar un aviso al ejecutar el instalador.
